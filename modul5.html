@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Praktikum Modul 05 - Bootstrap 5</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <header class="container-fluid bg-dark text-white py-5 text-center">
+    <h1 class="display-5 fw-bold">Praktikum Modul 05: Bootstrap 5</h1>
+    <p class="lead mb-0">Nama: Farid Rahman Arrasy | NPM: 063 | Kelas: 3B - Informatika</p>
+  </header>
+
+  <main class="container my-4">
+    <div class="p-3 border rounded bg-light">
+        <section class="container my-5">
+            <h3 class="mb-3">5.2 Grid System & Layout</h3>
+              
+            <div class="row g-3 mb-3">
+              <div class="col-md-9">
+                <div class="p-3 bg-dark text-white rounded">Konten Utama </div>
+              </div>
+              <div class="col-md-3">
+                <div class="p-3 bg-secondary text-white rounded">Sidebar </div>
+              </div>
+            </div>
+          
+            <div class="row g-3">
+              <div class="col-sm-6 col-lg-4">
+                <div class="p-3 bg-success text-white rounded">Kolom 1 </div>
+              </div>
+              <div class="col-sm-6 col-lg-4">
+                <div class="p-3 bg-primary text-white rounded">Kolom 2 </div>
+              </div>
+              <div class="col-sm-12 col-lg-4">
+                <div class="p-3 bg-warning text-dark rounded">Kolom 3 </div>
+              </div>
+            </div>
+          </section>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+            <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Navbar Latihan Cihuy</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNavbar">
+                <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="#grid">Grid</a></li>
+                <li class="nav-item"><a class="nav-link" href="#komponen">Components</a></li>
+                <li class="nav-item"><a class="nav-link" href="#formulir">Forms</a></li>
+                </ul>
+            </div>
+            </div>
+        </nav>
+        
+        <section id="komponen" class="container my-5">
+            <h3 class="mb-3">5.3 Components</h3>
+        
+            <div class="mb-4">
+            <button type="button" class="btn btn-success">Tombol Utama</button>
+            <button type="button" class="btn btn-outline-danger ms-2">Tombol Outline</button>
+            <button type="button" class="btn btn-dark ms-2" data-bs-toggle="modal" data-bs-target="#modalInfo">
+                Buka Modal
+            </button>
+            </div>
+        
+            <div class="row g-3">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">HTML & CSS</h5>
+                    <p class="card-text">Membangun struktur halaman dan tampilan dasar web.</p>
+                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalInfo">Detail</button>
+                </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Bootstrap 5</h5>
+                    <p class="card-text">Membuat antarmuka responsif secara cepat tanpa jQuery.</p>
+                    <button type="button" class="btn btn-success btn-sm" data-bs-toggle="modal" data-bs-target="#modalInfo">Detail</button>
+                </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Git & GitHub</h5>
+                    <p class="card-text">Mengelola versi kode dan kolaborasi proyek tim.</p>
+                    <button type="button" class="btn btn-warning btn-sm" data-bs-toggle="modal" data-bs-target="#modalInfo">Detail</button>
+                </div>
+                </div>
+            </div>
+            </div>
+        </section>
+        
+        <div class="modal fade" id="modalInfo" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                <h5 class="modal-title">Informasi Praktikum</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                contoh komponen Modal Bootstrap 5 yang dipicu dari tombol dari <code>data-bs-toggle="modal"</code>.
+                </div>
+                <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+            </div>
+        </div>
+        <section id="formulir" class="container my-5">
+            <h3 class="mb-3">5.4 Forms & Validation</h3>
+          
+            <form id="formDaftar" class="needs-validation p-4 border rounded shadow-sm" novalidate>
+              <div class="form-floating mb-3">
+                <input type="text" class="form-control" id="nama" placeholder="Nama Lengkap" required>
+                <label for="nama">Nama Lengkap</label>
+                <div class="invalid-feedback">Nama lengkap wajib diisi!</div>
+              </div>
+          
+              <div class="form-floating mb-3">
+                <input type="email" class="form-control" id="email" placeholder="nama@unsika.ac.id" required>
+                <label for="email">Alamat Email</label>
+                <div class="invalid-feedback">Masukkan format email yang valid!</div>
+              </div>
+          
+              <div class="input-group has-validation mb-3">
+                <span class="input-group-text">@</span>
+                <input type="text" class="form-control" placeholder="Username GitHub" required>
+                <div class="invalid-feedback">Username wajib diisi!</div>
+              </div>
+          
+              <div class="mb-3">
+                <select class="form-select" required>
+                  <option value="" selected disabled>Pilih Program Studi</option>
+                  <option value="Informatika">Informatika</option>
+                  <option value="Sistem Informasi">Sistem Informasi</option>
+                </select>
+                <div class="invalid-feedback">Silakan pilih Program Studi!</div>
+              </div>
+                        
+              <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="setuju" required>
+                <label class="form-check-label" for="setuju">Data yang saya isi sudah benar.</label>
+                <div class="invalid-feedback">Centang persetujuan terlebih dahulu.</div>
+              </div>
+          
+              <button type="submit" class="btn btn-success">Kirim Data</button>
+            </form>
+          </section>
+          
+          <script>
+            const form = document.getElementById('formDaftar');
+            form.addEventListener('submit', function (event) {
+              if (!form.checkValidity()) {
+                event.preventDefault();
+                event.stopPropagation();
+              }
+              form.classList.add('was-validated');
+            });
+          </script>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
